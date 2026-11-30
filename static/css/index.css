@@ -1,0 +1,137 @@
+@font-face {
+    font-family: "Helvetica Neue";
+    src: url("../fonts/helvetica-neue.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
+
+.hero {
+    width: 50vw;
+    height: auto;
+}
+
+:root {
+    --text: #0A0A0A;
+    --background: #F8F8F8;
+
+    --blank-shadow: #00000050;
+
+    --red: #ff0000;
+    --red-shadow: #a00000;
+
+    --green: #1ec900;
+    --green-shadow: #0f6300;
+
+    --blue: #0000ff;
+    --blue-shadow: #0000a0;
+
+    --yellow: #f9ec06;
+    --yellow-shadow: #e8a600;
+
+    --pink: #ff00ff;
+    --pink-shadow: #bc00ea;
+}
+
+.key {
+    display: flex;
+    align-content: center;
+    justify-content: left;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.key-item {
+    display: flex;
+    align-content: center;
+    justify-content: left;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 5px;
+    font-family: Helvetica Neue, Arial, sans-serif;
+}
+
+.grid {
+    display: flex;
+    align-content: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 70px;
+}
+
+.key-boxr {
+    width: 13px;
+    height: 10px;
+    background-color: var(--red);
+    box-shadow: inset 0 0 10px var(--red-shadow);
+}
+
+.key-boxg {
+    width: 13px;
+    height: 10px;
+    background-color: var(--green);
+    box-shadow: inset 0 0 10px var(--green-shadow);
+}
+
+.key-boxb {
+    width: 13px;
+    height: 10px;
+    background-color: var(--blue);
+    box-shadow: inset 0 0 10px var(--blue-shadow);
+}
+
+.key-boxy {
+    width: 13px;
+    height: 10px;
+    background-color: var(--yellow);
+    box-shadow: inset 0 0 10px var(--yellow-shadow);
+}
+
+.key-boxp {
+    width: 13px;
+    height: 10px;
+    background-color: var(--pink);
+    box-shadow: inset 0 0 10px var(--pink-shadow);
+}
+
+.boxw {
+    width: 85px;
+    height: 65px;
+    box-shadow: inset 0 0 10px var(--blank-shadow);
+}
+
+.boxr {
+    width: 85px;
+    height: 65px;
+    background-color: var(--red);
+    box-shadow: inset 0 0 10px var(--red-shadow);
+}
+
+.boxg {
+    width: 85px;
+    height: 65px;
+    background-color: var(--green);
+    box-shadow: inset 0 0 10px var(--green-shadow);
+}
+
+.boxb {
+    width: 85px;
+    height: 65px;
+    background-color: var(--blue);
+    box-shadow: inset 0 0 10px var(--blue-shadow);
+}
+
+.boxy {
+    width: 85px;
+    height: 65px;
+    background-color: var(--yellow);
+    box-shadow: inset 0 0 10px var(--yellow-shadow);
+}
+
+.boxp {
+    width: 85px;
+    height: 65px;
+    background-color: var(--pink);
+    box-shadow: inset 0 0 10px var(--pink-shadow);
+}
