@@ -1,6 +1,6 @@
 @font-face {
     font-family: "bianzhidai Cloud";
-    src: url("../fonts/bianzhidai-cloud.woff") format("woff");
+    src: url("../fonts/bianzhidai-cloud-wordmark.woff2") format("woff2"); /* This works because the wordmark file only includes the glyphs used on the site, which makes it smaller, but the true reason is still unknown. */
     font-weight: 900;
     font-display: swap;
 }
@@ -23,7 +23,7 @@ html {
 h1 {
     font-size: 7.2rem;
     font-weight: 500;
-    font-family: bianzhidai Cloud, monospace;
+    font-family: "bianzhidai Cloud", monospace;
 }
 
 h2 {
